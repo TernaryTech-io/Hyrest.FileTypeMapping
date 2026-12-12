@@ -1,0 +1,6 @@
+root = true
+
+[*.cs]
+# Missing XML comments are shown in the IDE but do not fail or clutter the build.
+# Document new public members; existing gaps are listed as suggestions.
+dotnet_diagnostic.CS1591.severity = suggestion
